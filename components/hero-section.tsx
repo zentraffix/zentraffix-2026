@@ -4,6 +4,14 @@ import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Star, ArrowRight } from 'lucide-react';
 
+const particlePositions = [
+  { left: '12%', top: '20%' },
+  { left: '68%', top: '12%' },
+  { left: '30%', top: '65%' },
+  { left: '82%', top: '55%' },
+  { left: '48%', top: '38%' },
+];
+
 const reviews = [
   { text: 'Our revenue doubled in 90 days', author: 'Veerakumar S' },
   { text: 'Best marketing team we\'ve worked with', author: 'Arul' },
@@ -30,8 +38,8 @@ export default function HeroSection() {
             className="absolute w-40 h-40 rounded-full blur-3xl"
             style={{
               background: `radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, rgba(59, 130, 246, 0) 70%)`,
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
+              left: particlePositions[i].left,
+              top: particlePositions[i].top,
             }}
             animate={{
               x: [0, 100, 0],
